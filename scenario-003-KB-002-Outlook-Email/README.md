@@ -1,61 +1,34 @@
-KB-002 – Outlook / Email Troubleshooting
-
+KB-002: Outlook / Email Troubleshooting
+Tier 1 Help Desk – Practical Troubleshooting Labs
 Overview
-This knowledge base contains seven realistic Tier 1 Help Desk simulations focused on Microsoft Outlook and business email troubleshooting.
+This collection contains seven simulated Tier 1 Help Desk scenarios focused on diagnosing and troubleshooting Microsoft Outlook and business email issues in a Windows environment.
 
-The scenarios are designed to practise structured investigation, clear communication with end users, appropriate use of diagnostic tools, verification, documentation, and escalation.
+Each scenario is based on a realistic support ticket. The objective is to practise gathering information, performing diagnostic tests, interpreting results, identifying potential causes, documenting findings, and deciding when to escalate an issue.
 
-The simulations use a typical Windows 11 and Microsoft 365 business environment. Outlook is the email client; Exchange Online provides the underlying mailbox and email service in the scenarios unless otherwise stated.
-
+The simulations follow a practical troubleshooting approach, with an emphasis on understanding the reasoning behind each diagnostic step rather than simply following instructions. The scenarios use a typical Windows 11 and Microsoft 365 business environment, with Outlook as the email client and Exchange Online providing the mailbox service.
 Learning Objectives
-By completing these scenarios, I practised how to:
-- Identify whether an email issue is limited to the Outlook desktop client or affects the mailbox/service.
-- Compare Outlook desktop with Outlook on the web.
-- Investigate sending, receiving, authentication, attachments, search, application crashes, and messages moved out of the Inbox.
-- Use built-in Windows and Outlook troubleshooting tools.
-- Interpret diagnostic findings without treating correlation as proof of causation.
-- Protect user data and follow authorization and company procedures.
-- Verify a resolution and decide when to monitor, escalate, or close a ticket.
-- 
-Lab Structure
-Stage	Format	Scenarios
-Stage 1	Guided	HD-008, HD-009, HD-010
-Stage 2	Independent	HD-011, HD-012
-Stage 3	No Cheat Sheet	HD-013, HD-014
-
-Scenarios
-Ticket	Scenario	Outcome
-[HD-008](HD-008-Outlook-Email-Issue.md)	Outlook emails stuck in Outbox	Resolved – Work Offline was enabled
-[HD-009](HD-009-Outlook-Not-Receiving-Emails.md)	Outlook not receiving emails	Resolved – mailbox storage quota reached
-[HD-010](HD-010-Outlook-Repeated-Password-Prompts.md)	Outlook repeatedly asks for password	Resolved – relevant saved Office credential cleared and user reauthenticated
-[HD-011](HD-011-Outlook-Attachments-Not-Sending.md)	Outlook attachments not sending	Diagnosed – desktop Outlook issue; repair/escalation recommended
-[HD-012](HD-012-Outlook-Search-Not-Working.md)	Outlook search not working	Resolved – Windows Search index rebuilt
-[HD-013](HD-013-Outlook-Crashes-When-Opening.md)	Outlook crashes during startup	Resolved – SFC repaired system files; Outlook then worked
-[HD-014](HD-014-Outlook-Emails-Disappearing.md)	Emails disappearing from Inbox	Likely cause identified – accidental actions in Apple Mail; final monitoring pending
-
-Key Troubleshooting Principles
-1. Compare Outlook desktop with Outlook on the web
-This is a useful early isolation step.
-- If Outlook on the web works but desktop Outlook does not, focus on the local Outlook profile, installation, add-ins, cached credentials, indexing, or Windows environment.
-- If both clients show the same issue, investigate the mailbox, account, service, rules, or another connected device.
-This comparison helps narrow the scope; it does not by itself identify the root cause.
-2. Investigate before making changes
-Collect symptoms, scope, timing, error messages, recent changes, and examples. Use diagnostic results to build and test hypotheses instead of jumping to a fix.
-3. Protect user data and credentials
-- Do not delete emails, attachments, or mailbox content without user authorization and in accordance with retention policies.
-- Do not ask users to share passwords or MFA codes.
-- Follow company procedures before clearing saved credentials, repairing Office, changing settings, or modifying accounts.
-- Do not restore quarantined files or allow detected applications without an approved security process.
-4. Verify the outcome
-A change is not a confirmed resolution until the user can complete the affected task. Test the relevant function, confirm the user's experience, and monitor when appropriate.
-5. Escalate with useful evidence
-When Tier 1 permissions or procedures prevent further action, document what was tested, the results, the likely scope, and the next recommended action. Escalation should include investigation, not just a statement that the issue persists.
-
+- Distinguish issues affecting the Outlook desktop application from issues affecting the mailbox or email service.
+- Troubleshoot common sending, receiving, authentication, attachment, and search problems.
+- Investigate Outlook application crashes and messages disappearing from the Inbox.
+- Compare Outlook desktop with Outlook on the web to help isolate problems.
+- Use built-in Outlook and Windows diagnostic tools.
+- Understand how mailbox rules and other connected devices can affect email.
+- Recognise the limits of Tier 1 support and when escalation is required.
+- Document troubleshooting steps, findings, and outcomes clearly.
+Lab Scenarios
+Lab	Scenario	Main Topics
+HD-008	Outlook Emails Stuck in Outbox	Work Offline, Exchange connectivity, verification
+HD-009	Outlook Not Receiving Emails	Mailbox storage quota, delivery, retention policies
+HD-010	Outlook Repeatedly Asking for Password	Windows Credential Manager, saved credentials, MFA
+HD-011	Outlook Attachments Not Sending	Outlook on the web, Safe Mode, profiles, Office repair
+HD-012	Outlook Search Not Working	Search scope, Windows Search, indexing
+HD-013	Outlook Crashes When Opening	Event Viewer, application errors, Safe Mode, SFC
+HD-014	Outlook Emails Disappearing from Inbox	Deleted Items, Archive, mailbox rules, mobile mail apps
 Tools and Features Practised
 - Outlook desktop and Outlook on the web
 - Outlook Send / Receive and Work Offline
 - Outlook rules and mailbox folders
-- Microsoft 365 mailbox storage
+- Microsoft 365 mailbox storage settings
 - Windows Credential Manager
 - Outlook Safe Mode (outlook.exe /safe)
 - Outlook profile creation
@@ -66,17 +39,26 @@ Tools and Features Practised
 - Windows Security – Protection history
 - Event Viewer – Windows Logs / Application
 - Microsoft 365 Quick Repair
-- Windows System File Checker (sfc /scannow)
+- System File Checker (sfc /scannow)
 - Apple Mail connected to a Microsoft Exchange account
-  
-Important Notes
-- These are simulated support tickets created for learning and portfolio purposes. They do not represent access to a real company's tenant or user devices.
-- Ticket details and user names are fictional.
-- The scenarios demonstrate investigation and decision-making, not a universal procedure for every organization. Always follow the organization's policies, change controls, and escalation paths.
-- Some outcomes are probable diagnoses rather than proven root causes. The documentation distinguishes confirmed results from assumptions and remaining verification.
-Final Reflection
-This collection strengthened my ability to troubleshoot Outlook systematically instead of treating every email issue as an Outlook application problem.
-
-A key lesson was to establish whether a fault belongs to the desktop client, the Windows environment, the mailbox, or another connected device. I also practised interpreting logs and diagnostic results, respecting user data, and continuing an investigation far enough to provide a useful escalation when a repair is outside Tier 1 scope.
-
-The most important habit reinforced throughout the lab was to verify each conclusion with evidence and confirm the user's issue is actually resolved.
+Troubleshooting Methodology
+The scenarios follow a structured troubleshooting process:
+1. Identify the problem and gather information from the user.
+2. Establish the scope and compare Outlook desktop with Outlook on the web.
+3. Check account, mailbox, application, and Windows-related conditions as appropriate.
+4. Perform targeted diagnostic tests.
+5. Interpret results and identify possible causes without treating correlation as proof.
+6. Apply an authorised fix or escalate when necessary.
+7. Verify the outcome, document findings, and monitor when appropriate.
+Tier 1 Support Principles
+Throughout these labs, particular attention is given to:
+- Making one change at a time and testing the result.
+- Avoiding unauthorised account, application, or system changes.
+- Protecting user data and following mailbox retention policies.
+- Never requesting or handling a user's password or MFA code.
+- Distinguishing symptoms, probable causes, and confirmed root causes.
+- Recording diagnostic results accurately.
+- Escalating issues that require higher permissions or specialist investigation, with useful evidence and recommended next steps.
+- Verifying that the user can successfully perform the affected task before closing a ticket.
+Disclaimer
+These are educational simulations created for practical learning and portfolio development. The scenarios and ticket details are fictional and do not represent actual company incidents. Procedures may vary between organisations; always follow the applicable company policies, security requirements, and escalation processes.
